@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanaysay · GuniTala</title>
+<meta name="description" content="Sanaysay sa GuniTala. Malayang anyo ng pagsulat kung saan inilalahad ng sumulat ang sariling pananaw hinggil sa isang paksa.">
+<meta name="author" content="Pangkat 2 — Mabisang Komunikasyon">
+<meta name="theme-color" content="#1b1006">
+<meta property="og:title" content="Sanaysay · GuniTala">
+<meta property="og:description" content="Sanaysay sa GuniTala. Malayang anyo ng pagsulat kung saan inilalahad ng sumulat ang sariling pananaw hinggil sa isang paksa.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="gunitala-logo.png">
+<link rel="icon" href="gunitala-logo.png">
+<link rel="stylesheet" href="assets/tipo.css">
+<link rel="stylesheet" href="assets/gunitala.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <filter id="gilid-punit" x="-4%" y="-2%" width="108%" height="104%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.055" numOctaves="3" seed="9" result="ingay"/>
+    <feDisplacementMap in="SourceGraphic" in2="ingay" scale="7"
+                       xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <linearGradient id="g-balahibo" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#e8c98a"/><stop offset="55%" stop-color="#b1873f"/>
+    <stop offset="100%" stop-color="#6d451b"/>
+  </linearGradient>
+  <radialGradient id="g-tinta" cx="42%" cy="36%" r="66%">
+    <stop offset="0%" stop-color="#2a1a0c"/><stop offset="100%" stop-color="#0a0501"/>
+  </radialGradient>
+  <linearGradient id="g-tanso" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#a9743a"/><stop offset="100%" stop-color="#4d3018"/>
+  </linearGradient>
+</defs>
+
+<symbol id="i-hanap" viewBox="0 0 22 22" fill="none" stroke="currentColor"
+        stroke-width="1.7" stroke-linecap="round">
+  <circle cx="9.2" cy="9.2" r="6.3"/><path d="M13.8 13.8 L19 19"/>
+</symbol>
+<symbol id="i-palaso" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M2 8h11.5M9.5 4 13.8 8l-4.3 4"/>
+</symbol>
+<symbol id="i-balik" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M14 8H2.5M6.5 4 2.2 8l4.3 4"/>
+</symbol>
+<symbol id="i-taas" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 13.5V3M3.8 7.2 8 3l4.2 4.2"/>
+</symbol>
+<symbol id="i-hamon" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+        stroke-width="1.6" stroke-linecap="round">
+  <path d="M2.5 5.5h15M2.5 10h15M2.5 14.5h15"/>
+</symbol>
+<symbol id="i-ekis" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+        stroke-width="1.6" stroke-linecap="round">
+  <path d="M4.8 4.8 15.2 15.2M15.2 4.8 4.8 15.2"/>
+</symbol>
+<symbol id="i-selyo" viewBox="0 0 64 64">
+  <path fill="currentColor" d="M60.27 32.00 C60.23 34.98 59.97 37.90 59.38 40.90 C58.78 43.89 58.49 47.61 56.70 49.95 C54.92 52.29 51.30 53.39 48.65 54.92 C46.01 56.46 43.59 58.14 40.82 59.14 C38.04 60.14 34.86 61.17 32.00 60.92 C29.14 60.67 26.46 58.63 23.66 57.67 C20.86 56.70 17.75 56.53 15.21 55.10 C12.68 53.68 10.38 51.43 8.44 49.12 C6.50 46.81 4.06 44.09 3.56 41.24 C3.06 38.39 5.08 34.96 5.45 32.00 C5.82 29.04 4.94 26.08 5.79 23.48 C6.64 20.89 9.10 19.03 10.53 16.40 C11.96 13.78 12.31 9.81 14.37 7.74 C16.44 5.68 19.97 4.35 22.91 4.01 C25.84 3.67 28.90 5.92 32.00 5.70 C35.10 5.48 38.51 2.45 41.52 2.69 C44.53 2.93 47.71 5.12 50.06 7.14 C52.42 9.16 54.06 12.17 55.65 14.81 C57.25 17.46 58.86 20.16 59.63 23.02 C60.40 25.89 60.31 29.02 60.27 32.00 Z"/>
+  <path fill="none" stroke="#ece0be" stroke-width="1.5" opacity=".5" d="M52.61 32.00 C52.57 34.31 51.67 36.62 50.94 38.90 C50.22 41.17 49.77 43.92 48.29 45.66 C46.80 47.41 44.14 48.26 42.02 49.35 C39.90 50.44 37.82 51.79 35.56 52.21 C33.31 52.63 30.79 52.29 28.50 51.85 C26.21 51.41 24.01 50.59 21.84 49.59 C19.68 48.59 16.88 47.66 15.50 45.85 C14.12 44.03 14.20 41.02 13.56 38.71 C12.91 36.41 11.66 34.25 11.62 32.00 C11.58 29.75 12.48 27.36 13.31 25.20 C14.13 23.03 15.23 21.02 16.55 19.04 C17.87 17.05 19.21 14.44 21.20 13.30 C23.19 12.15 26.11 12.47 28.51 12.18 C30.91 11.89 33.32 11.21 35.60 11.58 C37.88 11.95 40.08 13.25 42.16 14.40 C44.24 15.55 46.59 16.73 48.09 18.50 C49.59 20.27 50.40 22.78 51.15 25.03 C51.91 27.28 52.64 29.69 52.61 32.00 Z"/>
+  <path fill="#ece0be" opacity=".45"
+        d="M32 20 34.4 28.6 43 26.2 37.4 33 43 39.8 34.4 37.4 32 46 29.6 37.4 21 39.8 26.6 33 21 26.2 29.6 28.6Z"/>
+</symbol>
+<symbol id="o-fleuron" viewBox="0 0 60 20">
+  <path fill="currentColor" d="M30 3 L35.5 10 L30 17 L24.5 10 Z M22.5 10 C15 3.5, 8.5 5.5, 1.5 10 C8.5 14.5, 15 16.5, 22.5 10 Z M37.5 10 C45 3.5, 51.5 5.5, 58.5 10 C51.5 14.5, 45 16.5, 37.5 10 Z"/>
+</symbol>
+<symbol id="o-sulok" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+  <path d="M1.5 38.5V9C1.5 4.9 4.9 1.5 9 1.5h29.5"/>
+  <path d="M1.5 20C11 20 20 11 20 1.5" opacity=".6"/>
+  <circle cx="7" cy="7" r="1.6" fill="currentColor" stroke="none"/>
+</symbol>
+<symbol id="o-marka" viewBox="0 0 64 64">
+  <g fill="none" stroke="currentColor" stroke-width="1.8">
+    <circle cx="32" cy="40" r="17.5"/>
+    <path d="M32 22.5V4M24.5 11H39.5M14.6 40h34.8M32 22.5v35"/>
+  </g>
+  <text x="23" y="52" text-anchor="middle" fill="currentColor"
+        font-family="Bodoni Moda, Georgia, serif" font-size="12" font-weight="700">G</text>
+  <text x="41" y="52" text-anchor="middle" fill="currentColor"
+        font-family="Bodoni Moda, Georgia, serif" font-size="12" font-weight="700">T</text>
+</symbol>
+<symbol id="i-aklat" viewBox="0 0 64 64" fill="none" stroke="currentColor"
+        stroke-width="1.9" stroke-linejoin="round">
+  <path d="M32 18c-6-5-16-7-24-6v34c8-1 18 1 24 6 6-5 16-7 24-6V12c-8-1-18 1-24 6Z"/>
+  <path d="M32 18v40"/>
+  <g stroke-width="1.3" opacity=".55">
+    <path d="M14 24h11M14 30h11M14 36h9M39 24h11M39 30h11M39 36h9"/>
+  </g>
+</symbol>
+
+<symbol id="p-panulat" viewBox="0 0 70 260">
+  <path fill="url(#g-balahibo)" stroke="#40290f" stroke-width="1.5"
+        d="M35 8C15 30 6 70 10 120c3 35 10 65 20 95l4 30c0 0-4 5-7 13l6-8 3 8 4-12-4-30c12-30 21-62 22-98C60 68 53 30 35 8Z"/>
+  <path fill="none" stroke="#40290f" stroke-width="1.2" opacity=".7"
+        d="M35 12c-5 48-5 138-2 232"/>
+  <g stroke="#40290f" stroke-width=".8" opacity=".5">
+    <path d="M35 30 16 40M35 30l19 10M34 55 14 68M34 55l21 12M33 82 13 96M33 82l22 13M32 110l-18 14M32 110l22 13M31 138l-15 12M31 138l19 12M31 165l-13 11M31 165l15 11"/>
+  </g>
+</symbol>
+<symbol id="p-tintahan" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="47" fill="url(#g-tanso)" stroke="#241408" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="36" fill="#40290f" stroke="#241408" stroke-width="1.5"/>
+  <circle cx="60" cy="60" r="28" fill="url(#g-tinta)"/>
+  <path d="M42 46a24 24 0 0 1 26-8" fill="none" stroke="#c9a468"
+        stroke-width="3" stroke-linecap="round" opacity=".45"/>
+  <circle cx="104" cy="98" r="4.5" fill="#120802" opacity=".8"/>
+  <circle cx="112" cy="106" r="2.4" fill="#120802" opacity=".65"/>
+</symbol>
+<symbol id="p-sobre" viewBox="0 0 180 118">
+  <rect x="3" y="3" width="174" height="112" fill="#e2d0a4" stroke="#6f5028" stroke-width="2.5"/>
+  <path d="M3 6 90 62 177 6" fill="none" stroke="#6f5028" stroke-width="2.5"/>
+  <path d="M3 112 64 62M177 112 116 62" fill="none" stroke="#6f5028" stroke-width="2" opacity=".6"/>
+  <path fill="#9e2b1e" transform="translate(74 46) scale(.5)" d="M60.27 32.00 C60.23 34.98 59.97 37.90 59.38 40.90 C58.78 43.89 58.49 47.61 56.70 49.95 C54.92 52.29 51.30 53.39 48.65 54.92 C46.01 56.46 43.59 58.14 40.82 59.14 C38.04 60.14 34.86 61.17 32.00 60.92 C29.14 60.67 26.46 58.63 23.66 57.67 C20.86 56.70 17.75 56.53 15.21 55.10 C12.68 53.68 10.38 51.43 8.44 49.12 C6.50 46.81 4.06 44.09 3.56 41.24 C3.06 38.39 5.08 34.96 5.45 32.00 C5.82 29.04 4.94 26.08 5.79 23.48 C6.64 20.89 9.10 19.03 10.53 16.40 C11.96 13.78 12.31 9.81 14.37 7.74 C16.44 5.68 19.97 4.35 22.91 4.01 C25.84 3.67 28.90 5.92 32.00 5.70 C35.10 5.48 38.51 2.45 41.52 2.69 C44.53 2.93 47.71 5.12 50.06 7.14 C52.42 9.16 54.06 12.17 55.65 14.81 C57.25 17.46 58.86 20.16 59.63 23.02 C60.40 25.89 60.31 29.02 60.27 32.00 Z"/>
+</symbol>
+</svg>
+
+<a class="laktawan" href="#nilalaman">Laktawan, dumiretso sa nilalaman</a>
+
+<div id="pasimula" role="status" aria-label="Naglilimbag">
+  <div class="plato plato--taas"></div>
+  <div class="plato plato--baba"></div>
+  <div class="nilalaman">
+    <img src="gunitala-logo.png" alt="" width="220" height="173">
+    <div class="sukat-guhit"><i></i></div>
+    <p class="titik">Inililimbag</p>
+  </div>
+</div>
+<div id="tabing" aria-hidden="true"></div>
+<div class="mesa" aria-hidden="true"></div>
+<canvas id="alikabok" aria-hidden="true"></canvas>
+
+<div class="balumbon" aria-hidden="true"></div>
+
+<header class="ulohan">
+  <div class="ulohan__loob">
+    <a class="tatak" href="IDKYOUTUBETUTURIALINDEX.html" aria-label="GuniTala, unang pahina">
+      <img src="gunitala-logo.png" alt="" width="40" height="40">
+      <span>
+        <span class="tatak__pangalan">GuniTala</span>
+        <span class="tatak__lagay">Pangkat II</span>
+      </span>
+    </a>
+
+    <nav class="tala" aria-label="Pangunahing talaan">
+      <a href="panimula.html">Panimula</a>
+      <a href="IDKYOUTUBETUTURIALINDEX.html#mga-bahagi">Lahat</a>
+      <a href="talaan.html">Mga Sulatin</a>
+      <a href="IDKYOUTUBETUTURIALINDEX.html#makata">Mga Makata</a>
+    </nav>
+
+    <button class="pindutan-ulo hanapin-pindutan" type="button" data-hanap-pindutan
+            aria-label="Hanapin ang akda">
+      <svg aria-hidden="true"><use href="#i-hanap"/></svg>
+      <kbd>/</kbd>
+    </button>
+    <button class="pindutan-ulo hamon" type="button"
+            aria-expanded="false" aria-label="Buksan ang talaan ng mga pahina">
+      <svg aria-hidden="true"><use href="#i-hamon"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="tala-lagusan" role="dialog" aria-modal="true" aria-label="Talaan">
+  <nav>
+    <ol>
+        <li style="--i:0"><a href="panimula.html"><span class="bilang">1</span>Panimula</a></li>
+        <li style="--i:1"><a href="IDKYOUTUBETUTURIALINDEX.html#mga-bahagi"><span class="bilang">2</span>Lahat</a></li>
+        <li style="--i:2"><a href="talaan.html"><span class="bilang">3</span>Mga Sulatin</a></li>
+        <li style="--i:3"><a href="IDKYOUTUBETUTURIALINDEX.html#makata"><span class="bilang">4</span>Mga Makata</a></li>
+    </ol>
+  </nav>
+</div>
+
+<div id="kahon-talaan" role="dialog" aria-modal="true" aria-hidden="true"
+     aria-label="Hanapin sa talaan ng akda">
+  <div class="kahon">
+    <div class="kahon__ulo">
+      <svg aria-hidden="true"><use href="#i-hanap"/></svg>
+      <label class="sr-lamang" for="hanap-titik">Hanapin ang pamagat o manunulat</label>
+      <input id="hanap-titik" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Hanapin ang pamagat, manunulat, o uri…">
+    </div>
+    <div class="kahon__salain">
+        <button class="tsip" type="button" data-uri="lahat" aria-pressed="true">Lahat</button>
+        <button class="tsip" type="button" data-uri="sanaysay" aria-pressed="false">Sanaysay</button>
+        <button class="tsip" type="button" data-uri="maiksingkwento" aria-pressed="false">Maikling Kwento</button>
+        <button class="tsip" type="button" data-uri="balita" aria-pressed="false">Balita</button>
+        <button class="tsip" type="button" data-uri="tula" aria-pressed="false">Tula</button>
+        <button class="tsip" type="button" data-uri="alamat" aria-pressed="false">Alamat</button>
+        <button class="tsip" type="button" data-uri="kwentongbayan" aria-pressed="false">Kwentong Bayan</button>
+        <button class="tsip" type="button" data-uri="lathalain" aria-pressed="false">Lathalain</button>
+        <button class="tsip" type="button" data-uri="editoryal" aria-pressed="false">Editoryal</button>
+        <button class="tsip" type="button" data-uri="parabula" aria-pressed="false">Parabula</button>
+        <button class="tsip" type="button" data-uri="pabula" aria-pressed="false">Pabula</button>
+    </div>
+    <div class="kahon__bunga">
+      <ul id="hanap-bunga"></ul>
+      <p class="kahon__wala" id="hanap-wala" hidden>Hi Si Adam ito Idk ano yan sinesearch mo</p>
+    </div>
+    <div class="kahon__paa">
+      <span>↑ ↓ pumili · ↵ buksan · esc isara</span>
+      <span id="hanap-bilang"></span>
+    </div>
+  </div>
+</div>
+
+
+<main id="nilalaman">
+  <div class="pahina pahina--luwang">
+
+    <section class="bahagi">
+      <nav class="landas" aria-label="Kinaroroonan"><a href="IDKYOUTUBETUTURIALINDEX.html">Unang Pahina</a><span class="hiwalay" aria-hidden="true">/</span><a href="IDKYOUTUBETUTURIALINDEX.html#mga-bahagi">Mga Bahagi</a><span class="hiwalay" aria-hidden="true">/</span><span>Sanaysay</span></nav>
+      <div class="ulo-plato ulo-plato--kaliwa">
+        <h1 class="ulo-pamagat" data-titik>Sanaysay</h1>
+        <p class="ulo-tagline">Malayang anyo ng pagsulat kung saan inilalahad ng sumulat ang sariling pananaw hinggil sa isang paksa.</p>
+        <span class="hanay ulo-meta">Bea Janine Nacario &middot; Marchella Anne Lozada &middot; Nhanz Chloie Perez</span>
+      </div>
+    </section>
+
+    <section class="bahagi">
+      <div class="basa-balangkas">
+        <aside class="gilid-talaan" aria-label="Nilalaman ng pahinang ito">
+          <h2>Nilalaman</h2>
+          <ol></ol>
+        </aside>
+        <div>
+    <article class="sulatin" id="kahalagahan-ng-mabisang-komunikasyon" data-lantad="taas">
+      <header class="sulatin__ulo">
+        <span class="sulatin__uri">Sanaysay</span>
+        <h3>Kahalagahan ng Mabisang Komunikasyon sa Ating Buhay</h3>
+        <p class="sulatin__linya">
+          <span class="may-akda">ni <a href="tagalikha-bea.html">Bea Janine Nacario</a></span>
+        </p>
+      </header>
+      <div class="sulatin__katawan"><p>Ang komunikasyon ay isang mahalagang bahagi ng ating pang araw araw na buhay. Sa pamamagitan nito, ipinapahayag natin ang ating mga iniisip, nararamdaman, pangangailangan, at opinyon sa iba. Hindi lamang ito pagsasalita dahil kabilang dito ang pakikinig, pag unawa, pagsusulat, at paggamit ng mga kilos at ekspresyon. Sa simpleng pakikipag-usap sa pamilya, kaibigan, guro, at iba pang mga tao, makakakita tayo ng pagkakataon upang mas makilala at maunawaan ang isa't isa sa iba pang mga tao. Kaya mahalaga ang mabuting komunikasyon upang maiwasan ang hindi pag-unawa at magkaroon ng maayos na relasyon sa kapwa.</p>
+        <p>Malaking bahagi ang mabisang komunikasyon sa ating bansa sapagkat halos lahat ng bagay na ginagawa natin ay nangangailangan ng pakikipag-ugnayan sa iba. Bilang isang mag-aaral, mahalaga ito para sa pakikinig, pagsagot, pagbabahagi ng opinyon, at pakikipagtulungan sa guro at mga kaklase. Sa mga pangkatang gawain, halimbawa, hindi sapat lamang natin malaman ang ating sariling opinyon. Ang maging maalam ng bawat miyembro ng pangkat ay makatutulong sa mas maayos at napahahalagahang pag-unawa ng bawat isa upang makabuo ng mas maginhawa at maayos na resulta. May mga pagkakataon na hindi tayo magkasundo sa isang bagay subalit hindi nangangahulugan na kailangan agad makipagtalo. Maaari nating sabihin ang ating saloobin nang mahinahon at may respeto habang binibigyan din ang kapwa tao ng pagkakataon para magsalita. Sa ganitong paraan, natututo tayong makipag-usap nang hindi nakasasakit at mas nagiging bukas tayo sa iba't ibang pananaw.</p>
+        <p>Mahalaga rin sa atin ang komunikasyon sa pamilya sapagkat dito tayo nagpapahayag ng ating pagmamahal at mga nararamdaman. Minsan, tayo'y gumagawa ng mga bagay na hindi natin agad sasabihin sapagkat takot tayong hindi maintindihan. Subalit kapag natuto tayong magsalita nang maayos at maging bukas sa pamilya, mas nagiging madali para sa kanila na malaman at maintindihan ang ating mga nararamdaman. Sa pakikipagkaibigan naman, maraming hindi pagkakaunawaan ang maaari nating maiwasan kung marunong tayong magtanong at makinig bago kumilos base sa iba't ibang konklusyon. Partikular sa panahon ngayon kung kailan malaking bahagi ng komunikasyon ay nangyayari sa social media, kailangan nating maging maingat sa ating mga salita. Ang isang mensaheng para sa atin ay isang biro lamang ay maaaring ibang-iba ang ibig sabihin para sa iba. Ang maling impormasyon naman ay maaaring magbigay ng masamang epekto sa maraming tao. Kaya kailangan tayong mag-isip bago kumilos, at dapat nating suriin kung ang ating sasabihin ay tutulong, kinakailangan, at totoo.</p>
+        <p>Sa kabuuan, ang mabuting komunikasyon ay isang kasanayang mahalaga para sa lahat ng tao. Sa pamamagitan nito, napapadali ang ating pakikipag-ugnayan at nagkakaroon tayo ng maayos na relasyon sa pamilya, kaibigan, guro, kaklase, at iba't ibang tao. Natututo tayong magsalita nang may respeto, makinig nang may pag-unawa, at mag-isip bago magsabi ng isang bagay. Hindi natin maiiwasan ang hindi pagkakaunawaan, ngunit dapat nating isipin na kumilos nang may paggalang sa kapwa. Sa bawat salitang binibigkas natin, may pagkakataon itong magbigay ng saya, pag-asa, o kahit pagbabago sa buhay ng isang tao. Kaya't ang komunikasyon ay hindi lamang para marinig ang ating sariling boses, kundi upang makita at masagot natin ang maraming taong nasa paligid natin.</p></div>
+    </article>
+    <article class="sulatin" id="kapag-nagkasakit-ang-kalikasan" data-lantad="taas">
+      <header class="sulatin__ulo">
+        <span class="sulatin__uri">Sanaysay</span>
+        <h3>Kapag Nagkasakit ang Kalikasan, Sino ang Kawawa?</h3>
+        <p class="sulatin__linya">
+          <span class="may-akda">ni <a href="tagalikha-chella.html">Marchella Anne Lozada</a></span>
+        </p>
+      </header>
+      <div class="sulatin__katawan"><p>Ang pagkasira ng kalikasan ay ang simula ng paglubog ng ating lipunan. Tayo ay nakakatanggap ng mga pangangailangan at tulong mula sa ating kalikasan, ngunit bakit nga ba tayo rin ang mismong sumisira at pumapayag na sirain ito? Diba nga Pangulong Bongbong Marcos?</p>
+        <p>Ang Pilipinas ay kilala bilang isa sa pinakamayamang bansa dahil sa ating kalikasan, pero mayaman din tayo sa utang. Kaya't bakit pa natin ibibigay ang natatangi nating yaman? Ito ang nagsisilbing kabuhayan ng nakarami — ang pangingisda, pagmimina, at higit sa lahat, ang pagsasaka.</p>
+        <p>Gawin nating halimbawa ang programang "Pax Silica" kung saan ang grupo ng mga Amerikano ay nais kunin at tangayin ang ating yaman upang maipatayo at maipataguyod ang Artipisyal na Katalinuhan. Ang kapalit daw nito ay ang pagdadagdag ng trabaho. Kung tutuusin, kahit man ipatayo ito, makakalimutan pa rin ang kapaligiran—ang mga kabundukan at katubigan ay nasisira, gayunpaman ang kagandahan ng ating mga ilog at dagat. Lahat ito ay pinaglaban at inalagaan ng ating mga ninuno, na may posibilidad na mapunta lamang sa kamay ng ibang lahi.</p>
+        <p>Kung sakaling matuloy o maaprubahan ang planong ito, mararanasan natin ang malaking pagbabago — hindi lamang sa kalikasan, kundi pati na rin sa kabuhayan. Magdudulot ito ng malaking gastusin dahil sa pagdumi ng tubig at pagkasira ng kalikasan.</p>
+        <p>Kung mayroon mang dapat sisihin, tayo iyon. Sapagkat lahat tayo ay gumagawa at patuloy na gumagawa ng mali, nagdedesisyon nang padalos-dalos, at naging makasarili.</p>
+        <p>Sa pangkalahatan, ang pagkawalang-bahala sa ating kapaligiran ay mauuwi sa pagiging taong walang pasasalamat o ingrato. Kung ito man ay maririnig ng iba, para lamang nating pinapakita na tayo ay manloloko at mapagsamantala. Sapagkat pinakikinabangan nga natin, ngunit atin namang tinatapakan ang responsibilidad na mayroon tayo. Malulubog ang karamihan, lalo na ang mga taong nasa laylayan — na ngayon nga'y hirap na hirap na nakakahanap ng pera kahit pang kain na lamang. Kaya't tayo ay patuloy na magtulong-tulongan palakasin ang ating mga boses upang ito ay makarating sa mga taong nasa itaas. Ipandamdam natin sa kanila na sila'y gahaman at mga walang puso — dahil ito ang nararapat at makatarungan para sa mga Pilipino.</p></div>
+    </article>
+    <article class="sulatin" id="pax-silica" data-lantad="taas">
+      <header class="sulatin__ulo">
+        <span class="sulatin__uri">Sanaysay</span>
+        <h3>Pax Silica: Ang Bagong Labanan ay Hindi na Lang sa Lupa</h3>
+        <p class="sulatin__linya">
+          <span class="may-akda">ni <a href="tagalikha-nhanz.html">Nhanz Chloie Perez</a></span>
+        </p>
+      </header>
+      <div class="sulatin__katawan"><p>May mga digmaang hindi na nangangailangan ng baril. Walang tangke sa lansangan, walang sundalong nakapila, at walang eroplanong lumilipad sa himpapawid. Ngunit sa likod ng mga computer, pabrika, laboratoryo, at data center, may isang labanan na unti-unting humuhubog sa kinabukasan ng mundo.</p>
+        <p>Ito ang laban para sa silicon.</p>
+        <p>Sa panahon ngayon, maaaring maliit lamang ang isang semiconductor chip sa ating paningin, ngunit napakalaki ng papel nito sa ating buhay. Nasa cellphone, sasakyan, computer, medical equipment, communication systems, at maging sa mga teknolohiyang gumagamit ng artificial intelligence ang maliliit na chip na ito. Kung tutuusin, hindi kalabisang sabihin na ang ilang milimetro ng materyal ay maaaring magkaroon ng impluwensiyang mas malaki pa sa isang buong industriya.</p>
+        <p>Dito pumapasok ang konsepto ng Pax Silica.</p>
+        <p>Ang "Pax" ay nangangahulugang kapayapaan, samantalang ang "Silica" ay tumutukoy sa materyal na mahalaga sa paggawa ng silicon-based semiconductors. Ngunit huwag tayong palilinlang sa salitang kapayapaan. Hindi ibig sabihin nito na wala nang kompetisyon.</p>
+        <p>Sa halip, ipinapakita ng Pax Silica kung paano nagiging sentro ng pandaigdigang kapangyarihan ang semiconductor industry. Ang bansang may kakayahang gumawa ng pinaka-mahusay na chips ay hindi lamang nagkakaroon ng teknolohikal na kalamangan. Nagkakaroon din ito ng malaking impluwensiya sa ekonomiya, seguridad, industriya, at maging sa politika.</p>
+        <p>At dito nagiging mas interesante ang usapin.</p>
+        <p>Noong unang panahon, ang mga bansa ay nag-uunahan sa pagkontrol sa lupa, langis, at iba pang likas na yaman. Ngayon, tila isa sa pinakamahalagang kayamanan ay hindi na lamang nakikita sa ilalim ng lupa. Maaari itong makita sa loob ng isang maliit na electronic chip.</p>
+        <p>Ang tanong ngayon: sino ang may kontrol sa teknolohiyang nagpapatakbo sa mundo?</p>
+        <p>Hindi simple ang sagot.</p>
+        <p>Ang paggawa ng isang advanced semiconductor ay hindi kayang gawin ng isang bansa lamang nang basta-basta. Kailangan nito ng napakaraming eksperto, specialized equipment, raw materials, research facilities, at komplikadong supply chain. Maaaring isang bansa ang may kakayahan sa disenyo, isa naman ang may kagamitan sa paggawa, habang ang iba ay may mahalagang materyales o manufacturing capacity.</p>
+        <p>Ibig sabihin, ang modernong teknolohiya ay nakasalalay sa isang napakahabang kadena. At kapag naputol ang isang bahagi nito, maaaring maapektuhan ang buong sistema.</p>
+        <p>Kaya hindi na nakapagtatakang nagsisikap ang iba't ibang bansa na palakasin ang kanilang sariling semiconductor industries. Ayaw nilang lubusang umasa sa ibang bansa para sa teknolohiyang itinuturing nang mahalaga sa kanilang ekonomiya at seguridad.</p>
+        <p>Dito nagiging komplikado ang Pax Silica. Sa isang banda, maaari itong maging pagkakataon para sa mga bansa na magtulungan. Maaari silang magbahagi ng kaalaman, bumuo ng research partnerships, mamuhunan sa industriya, at lumikha ng mas matatag na supply chain. Ngunit sa kabilang banda, maaari rin itong maging bagong anyo ng kompetisyon.</p>
+        <p>Kung ang teknolohiya ang bagong larangan ng kapangyarihan, sino ang mauunang makontrol ito? At higit sa lahat, sino ang maiiwan?</p>
+        <p>Ito ang tanong na dapat pagtuunan ng pansin ng Pilipinas. Hindi tayo kabilang sa pinakamalalaking producer ng advanced semiconductors sa mundo, ngunit hindi ibig sabihin na wala tayong papel. May semiconductor at electronics industry ang Pilipinas, at may mga Pilipinong inhinyero, siyentista, programmer, researcher, at iba pang propesyonal na may kakayahang makibahagi sa global technology ecosystem.</p>
+        <p>Ang kailangan lamang ay mas malaking suporta. Hindi sapat na sabihin nating gusto nating sumabay sa teknolohiya. Kailangang mamuhunan sa edukasyon, research and development, laboratories, infrastructure, at mga taong siyang gagawa ng teknolohiya.</p>
+        <p>Dahil sa huli, hindi naman silicon ang tunay na pinakamahalagang bahagi ng Pax Silica. Tao. Ang chip ay maaaring gawa sa silicon, ngunit ang ideya sa likod nito ay gawa ng utak ng tao. Ang teknolohiya ay maaaring maging napakamakapangyarihan, ngunit walang saysay ito kung walang taong may kaalaman upang bumuo, gumamit, at kumontrol dito nang responsable.</p>
+        <p>Kaya habang nag-uunahan ang mga makapangyarihang bansa sa pagbuo ng mas mabilis na chips at mas matatalinong AI, hindi dapat manatiling tagamasid lamang ang Pilipinas. Hindi natin kailangang maging pinakamakapangyarihan. Pero kailangan nating maging handa.</p>
+        <p>Sapagkat ang susunod na laban para sa pandaigdigang kapangyarihan ay maaaring hindi na tungkol sa kung sino ang may pinakamaraming lupa o langis. Maaaring tungkol na ito sa kung sino ang may pinakamaliit na chip, at pinakamalaking kakayahang gamitin ito.</p></div>
+    </article>
+        </div>
+      </div>
+
+      <a class="bumalik" href="IDKYOUTUBETUTURIALINDEX.html#mga-bahagi"><svg aria-hidden="true"><use href="#i-balik"/></svg>Bumalik sa mga bahagi</a>
+    </section>
+
+  </div>
+</main>
+
+<div class="kontrol-basa" aria-label="Mga kontrol sa pagbasa">
+  <button type="button" class="sa-taas" aria-label="Bumalik sa itaas">
+    <svg aria-hidden="true"><use href="#i-taas"/></svg>
+  </button>
+</div>
+
+<footer class="talababa">
+  <nav class="talababa__hanay" aria-label="Talaan sa paanan">
+    <a href="IDKYOUTUBETUTURIALINDEX.html">Unang Pahina</a>
+    <a href="panimula.html">Panimula</a>
+    <a href="talaan.html">Mga Sulatin</a>
+    <a href="IDKYOUTUBETUTURIALINDEX.html#makata">Mga Makata</a>
+  </nav>
+</footer>
+
+<script src="assets/akda.js"></script>
+<script src="assets/gunitala.js"></script>
+</body>
+</html>

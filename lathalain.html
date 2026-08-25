@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lathalain · GuniTala</title>
+<meta name="description" content="Lathalain sa GuniTala. Malalim at detalyadong artikulong tumatalakay sa isang paksa nang may saliksik at kulay.">
+<meta name="author" content="Pangkat 2 — Mabisang Komunikasyon">
+<meta name="theme-color" content="#1b1006">
+<meta property="og:title" content="Lathalain · GuniTala">
+<meta property="og:description" content="Lathalain sa GuniTala. Malalim at detalyadong artikulong tumatalakay sa isang paksa nang may saliksik at kulay.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="gunitala-logo.png">
+<link rel="icon" href="gunitala-logo.png">
+<link rel="stylesheet" href="assets/tipo.css">
+<link rel="stylesheet" href="assets/gunitala.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <filter id="gilid-punit" x="-4%" y="-2%" width="108%" height="104%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.055" numOctaves="3" seed="9" result="ingay"/>
+    <feDisplacementMap in="SourceGraphic" in2="ingay" scale="7"
+                       xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <linearGradient id="g-balahibo" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#e8c98a"/><stop offset="55%" stop-color="#b1873f"/>
+    <stop offset="100%" stop-color="#6d451b"/>
+  </linearGradient>
+  <radialGradient id="g-tinta" cx="42%" cy="36%" r="66%">
+    <stop offset="0%" stop-color="#2a1a0c"/><stop offset="100%" stop-color="#0a0501"/>
+  </radialGradient>
+  <linearGradient id="g-tanso" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#a9743a"/><stop offset="100%" stop-color="#4d3018"/>
+  </linearGradient>
+</defs>
+
+<symbol id="i-hanap" viewBox="0 0 22 22" fill="none" stroke="currentColor"
+        stroke-width="1.7" stroke-linecap="round">
+  <circle cx="9.2" cy="9.2" r="6.3"/><path d="M13.8 13.8 L19 19"/>
+</symbol>
+<symbol id="i-palaso" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M2 8h11.5M9.5 4 13.8 8l-4.3 4"/>
+</symbol>
+<symbol id="i-balik" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M14 8H2.5M6.5 4 2.2 8l4.3 4"/>
+</symbol>
+<symbol id="i-taas" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 13.5V3M3.8 7.2 8 3l4.2 4.2"/>
+</symbol>
+<symbol id="i-hamon" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+        stroke-width="1.6" stroke-linecap="round">
+  <path d="M2.5 5.5h15M2.5 10h15M2.5 14.5h15"/>
+</symbol>
+<symbol id="i-ekis" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+        stroke-width="1.6" stroke-linecap="round">
+  <path d="M4.8 4.8 15.2 15.2M15.2 4.8 4.8 15.2"/>
+</symbol>
+<symbol id="i-selyo" viewBox="0 0 64 64">
+  <path fill="currentColor" d="M60.27 32.00 C60.23 34.98 59.97 37.90 59.38 40.90 C58.78 43.89 58.49 47.61 56.70 49.95 C54.92 52.29 51.30 53.39 48.65 54.92 C46.01 56.46 43.59 58.14 40.82 59.14 C38.04 60.14 34.86 61.17 32.00 60.92 C29.14 60.67 26.46 58.63 23.66 57.67 C20.86 56.70 17.75 56.53 15.21 55.10 C12.68 53.68 10.38 51.43 8.44 49.12 C6.50 46.81 4.06 44.09 3.56 41.24 C3.06 38.39 5.08 34.96 5.45 32.00 C5.82 29.04 4.94 26.08 5.79 23.48 C6.64 20.89 9.10 19.03 10.53 16.40 C11.96 13.78 12.31 9.81 14.37 7.74 C16.44 5.68 19.97 4.35 22.91 4.01 C25.84 3.67 28.90 5.92 32.00 5.70 C35.10 5.48 38.51 2.45 41.52 2.69 C44.53 2.93 47.71 5.12 50.06 7.14 C52.42 9.16 54.06 12.17 55.65 14.81 C57.25 17.46 58.86 20.16 59.63 23.02 C60.40 25.89 60.31 29.02 60.27 32.00 Z"/>
+  <path fill="none" stroke="#ece0be" stroke-width="1.5" opacity=".5" d="M52.61 32.00 C52.57 34.31 51.67 36.62 50.94 38.90 C50.22 41.17 49.77 43.92 48.29 45.66 C46.80 47.41 44.14 48.26 42.02 49.35 C39.90 50.44 37.82 51.79 35.56 52.21 C33.31 52.63 30.79 52.29 28.50 51.85 C26.21 51.41 24.01 50.59 21.84 49.59 C19.68 48.59 16.88 47.66 15.50 45.85 C14.12 44.03 14.20 41.02 13.56 38.71 C12.91 36.41 11.66 34.25 11.62 32.00 C11.58 29.75 12.48 27.36 13.31 25.20 C14.13 23.03 15.23 21.02 16.55 19.04 C17.87 17.05 19.21 14.44 21.20 13.30 C23.19 12.15 26.11 12.47 28.51 12.18 C30.91 11.89 33.32 11.21 35.60 11.58 C37.88 11.95 40.08 13.25 42.16 14.40 C44.24 15.55 46.59 16.73 48.09 18.50 C49.59 20.27 50.40 22.78 51.15 25.03 C51.91 27.28 52.64 29.69 52.61 32.00 Z"/>
+  <path fill="#ece0be" opacity=".45"
+        d="M32 20 34.4 28.6 43 26.2 37.4 33 43 39.8 34.4 37.4 32 46 29.6 37.4 21 39.8 26.6 33 21 26.2 29.6 28.6Z"/>
+</symbol>
+<symbol id="o-fleuron" viewBox="0 0 60 20">
+  <path fill="currentColor" d="M30 3 L35.5 10 L30 17 L24.5 10 Z M22.5 10 C15 3.5, 8.5 5.5, 1.5 10 C8.5 14.5, 15 16.5, 22.5 10 Z M37.5 10 C45 3.5, 51.5 5.5, 58.5 10 C51.5 14.5, 45 16.5, 37.5 10 Z"/>
+</symbol>
+<symbol id="o-sulok" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+  <path d="M1.5 38.5V9C1.5 4.9 4.9 1.5 9 1.5h29.5"/>
+  <path d="M1.5 20C11 20 20 11 20 1.5" opacity=".6"/>
+  <circle cx="7" cy="7" r="1.6" fill="currentColor" stroke="none"/>
+</symbol>
+<symbol id="o-marka" viewBox="0 0 64 64">
+  <g fill="none" stroke="currentColor" stroke-width="1.8">
+    <circle cx="32" cy="40" r="17.5"/>
+    <path d="M32 22.5V4M24.5 11H39.5M14.6 40h34.8M32 22.5v35"/>
+  </g>
+  <text x="23" y="52" text-anchor="middle" fill="currentColor"
+        font-family="Bodoni Moda, Georgia, serif" font-size="12" font-weight="700">G</text>
+  <text x="41" y="52" text-anchor="middle" fill="currentColor"
+        font-family="Bodoni Moda, Georgia, serif" font-size="12" font-weight="700">T</text>
+</symbol>
+<symbol id="i-aklat" viewBox="0 0 64 64" fill="none" stroke="currentColor"
+        stroke-width="1.9" stroke-linejoin="round">
+  <path d="M32 18c-6-5-16-7-24-6v34c8-1 18 1 24 6 6-5 16-7 24-6V12c-8-1-18 1-24 6Z"/>
+  <path d="M32 18v40"/>
+  <g stroke-width="1.3" opacity=".55">
+    <path d="M14 24h11M14 30h11M14 36h9M39 24h11M39 30h11M39 36h9"/>
+  </g>
+</symbol>
+
+<symbol id="p-panulat" viewBox="0 0 70 260">
+  <path fill="url(#g-balahibo)" stroke="#40290f" stroke-width="1.5"
+        d="M35 8C15 30 6 70 10 120c3 35 10 65 20 95l4 30c0 0-4 5-7 13l6-8 3 8 4-12-4-30c12-30 21-62 22-98C60 68 53 30 35 8Z"/>
+  <path fill="none" stroke="#40290f" stroke-width="1.2" opacity=".7"
+        d="M35 12c-5 48-5 138-2 232"/>
+  <g stroke="#40290f" stroke-width=".8" opacity=".5">
+    <path d="M35 30 16 40M35 30l19 10M34 55 14 68M34 55l21 12M33 82 13 96M33 82l22 13M32 110l-18 14M32 110l22 13M31 138l-15 12M31 138l19 12M31 165l-13 11M31 165l15 11"/>
+  </g>
+</symbol>
+<symbol id="p-tintahan" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="47" fill="url(#g-tanso)" stroke="#241408" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="36" fill="#40290f" stroke="#241408" stroke-width="1.5"/>
+  <circle cx="60" cy="60" r="28" fill="url(#g-tinta)"/>
+  <path d="M42 46a24 24 0 0 1 26-8" fill="none" stroke="#c9a468"
+        stroke-width="3" stroke-linecap="round" opacity=".45"/>
+  <circle cx="104" cy="98" r="4.5" fill="#120802" opacity=".8"/>
+  <circle cx="112" cy="106" r="2.4" fill="#120802" opacity=".65"/>
+</symbol>
+<symbol id="p-sobre" viewBox="0 0 180 118">
+  <rect x="3" y="3" width="174" height="112" fill="#e2d0a4" stroke="#6f5028" stroke-width="2.5"/>
+  <path d="M3 6 90 62 177 6" fill="none" stroke="#6f5028" stroke-width="2.5"/>
+  <path d="M3 112 64 62M177 112 116 62" fill="none" stroke="#6f5028" stroke-width="2" opacity=".6"/>
+  <path fill="#9e2b1e" transform="translate(74 46) scale(.5)" d="M60.27 32.00 C60.23 34.98 59.97 37.90 59.38 40.90 C58.78 43.89 58.49 47.61 56.70 49.95 C54.92 52.29 51.30 53.39 48.65 54.92 C46.01 56.46 43.59 58.14 40.82 59.14 C38.04 60.14 34.86 61.17 32.00 60.92 C29.14 60.67 26.46 58.63 23.66 57.67 C20.86 56.70 17.75 56.53 15.21 55.10 C12.68 53.68 10.38 51.43 8.44 49.12 C6.50 46.81 4.06 44.09 3.56 41.24 C3.06 38.39 5.08 34.96 5.45 32.00 C5.82 29.04 4.94 26.08 5.79 23.48 C6.64 20.89 9.10 19.03 10.53 16.40 C11.96 13.78 12.31 9.81 14.37 7.74 C16.44 5.68 19.97 4.35 22.91 4.01 C25.84 3.67 28.90 5.92 32.00 5.70 C35.10 5.48 38.51 2.45 41.52 2.69 C44.53 2.93 47.71 5.12 50.06 7.14 C52.42 9.16 54.06 12.17 55.65 14.81 C57.25 17.46 58.86 20.16 59.63 23.02 C60.40 25.89 60.31 29.02 60.27 32.00 Z"/>
+</symbol>
+</svg>
+
+<a class="laktawan" href="#nilalaman">Laktawan, dumiretso sa nilalaman</a>
+
+<div id="pasimula" role="status" aria-label="Naglilimbag">
+  <div class="plato plato--taas"></div>
+  <div class="plato plato--baba"></div>
+  <div class="nilalaman">
+    <img src="gunitala-logo.png" alt="" width="220" height="173">
+    <div class="sukat-guhit"><i></i></div>
+    <p class="titik">Inililimbag</p>
+  </div>
+</div>
+<div id="tabing" aria-hidden="true"></div>
+<div class="mesa" aria-hidden="true"></div>
+<canvas id="alikabok" aria-hidden="true"></canvas>
+
+<div class="balumbon" aria-hidden="true"></div>
+
+<header class="ulohan">
+  <div class="ulohan__loob">
+    <a class="tatak" href="IDKYOUTUBETUTURIALINDEX.html" aria-label="GuniTala, unang pahina">
+      <img src="gunitala-logo.png" alt="" width="40" height="40">
+      <span>
+        <span class="tatak__pangalan">GuniTala</span>
+        <span class="tatak__lagay">Pangkat II</span>
+      </span>
+    </a>
+
+    <nav class="tala" aria-label="Pangunahing talaan">
+      <a href="panimula.html">Panimula</a>
+      <a href="IDKYOUTUBETUTURIALINDEX.html#mga-bahagi">Lahat</a>
+      <a href="talaan.html">Mga Sulatin</a>
+      <a href="IDKYOUTUBETUTURIALINDEX.html#makata">Mga Makata</a>
+    </nav>
+
+    <button class="pindutan-ulo hanapin-pindutan" type="button" data-hanap-pindutan
+            aria-label="Hanapin ang akda">
+      <svg aria-hidden="true"><use href="#i-hanap"/></svg>
+      <kbd>/</kbd>
+    </button>
+    <button class="pindutan-ulo hamon" type="button"
+            aria-expanded="false" aria-label="Buksan ang talaan ng mga pahina">
+      <svg aria-hidden="true"><use href="#i-hamon"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="tala-lagusan" role="dialog" aria-modal="true" aria-label="Talaan">
+  <nav>
+    <ol>
+        <li style="--i:0"><a href="panimula.html"><span class="bilang">1</span>Panimula</a></li>
+        <li style="--i:1"><a href="IDKYOUTUBETUTURIALINDEX.html#mga-bahagi"><span class="bilang">2</span>Lahat</a></li>
+        <li style="--i:2"><a href="talaan.html"><span class="bilang">3</span>Mga Sulatin</a></li>
+        <li style="--i:3"><a href="IDKYOUTUBETUTURIALINDEX.html#makata"><span class="bilang">4</span>Mga Makata</a></li>
+    </ol>
+  </nav>
+</div>
+
+<div id="kahon-talaan" role="dialog" aria-modal="true" aria-hidden="true"
+     aria-label="Hanapin sa talaan ng akda">
+  <div class="kahon">
+    <div class="kahon__ulo">
+      <svg aria-hidden="true"><use href="#i-hanap"/></svg>
+      <label class="sr-lamang" for="hanap-titik">Hanapin ang pamagat o manunulat</label>
+      <input id="hanap-titik" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Hanapin ang pamagat, manunulat, o uri…">
+    </div>
+    <div class="kahon__salain">
+        <button class="tsip" type="button" data-uri="lahat" aria-pressed="true">Lahat</button>
+        <button class="tsip" type="button" data-uri="sanaysay" aria-pressed="false">Sanaysay</button>
+        <button class="tsip" type="button" data-uri="maiksingkwento" aria-pressed="false">Maikling Kwento</button>
+        <button class="tsip" type="button" data-uri="balita" aria-pressed="false">Balita</button>
+        <button class="tsip" type="button" data-uri="tula" aria-pressed="false">Tula</button>
+        <button class="tsip" type="button" data-uri="alamat" aria-pressed="false">Alamat</button>
+        <button class="tsip" type="button" data-uri="kwentongbayan" aria-pressed="false">Kwentong Bayan</button>
+        <button class="tsip" type="button" data-uri="lathalain" aria-pressed="false">Lathalain</button>
+        <button class="tsip" type="button" data-uri="editoryal" aria-pressed="false">Editoryal</button>
+        <button class="tsip" type="button" data-uri="parabula" aria-pressed="false">Parabula</button>
+        <button class="tsip" type="button" data-uri="pabula" aria-pressed="false">Pabula</button>
+    </div>
+    <div class="kahon__bunga">
+      <ul id="hanap-bunga"></ul>
+      <p class="kahon__wala" id="hanap-wala" hidden>Hi Si Adam ito Idk ano yan sinesearch mo</p>
+    </div>
+    <div class="kahon__paa">
+      <span>↑ ↓ pumili · ↵ buksan · esc isara</span>
+      <span id="hanap-bilang"></span>
+    </div>
+  </div>
+</div>
+
+
+<main id="nilalaman">
+  <div class="pahina pahina--luwang">
+
+    <section class="bahagi">
+      <nav class="landas" aria-label="Kinaroroonan"><a href="IDKYOUTUBETUTURIALINDEX.html">Unang Pahina</a><span class="hiwalay" aria-hidden="true">/</span><a href="IDKYOUTUBETUTURIALINDEX.html#mga-bahagi">Mga Bahagi</a><span class="hiwalay" aria-hidden="true">/</span><span>Lathalain</span></nav>
+      <div class="ulo-plato ulo-plato--kaliwa">
+        <h1 class="ulo-pamagat" data-titik>Lathalain</h1>
+        <p class="ulo-tagline">Malalim at detalyadong artikulong tumatalakay sa isang paksa nang may saliksik at kulay.</p>
+        <span class="hanay ulo-meta">Nhanz Chloie Perez</span>
+      </div>
+    </section>
+
+    <section class="bahagi">
+      <div class="basa-balangkas">
+        <aside class="gilid-talaan" aria-label="Nilalaman ng pahinang ito">
+          <h2>Nilalaman</h2>
+          <ol></ol>
+        </aside>
+        <div>
+    <article class="sulatin" id="ang-hiyaw-sa-mundong-walang-tinig" data-lantad="taas">
+      <header class="sulatin__ulo">
+        <span class="sulatin__uri">Lathalain</span>
+        <h3>Ang Hiyaw sa Mundong Walang Tinig</h3>
+        <p class="sulatin__linya">
+          <span class="may-akda">ni <a href="tagalikha-nhanz.html">Nhanz Chloie Perez</a></span>
+        </p>
+      </header>
+      <div class="sulatin__katawan"><p>Sa unang segundo, marahil ay hindi natin mapapansin. Sisikat pa rin ang araw. Aandar pa rin ang mga sasakyan sa kalsada. Magigising pa rin ang mga bata sa tunog ng alarm clock, magmamadali sa trabaho ang mga magulang, magbubukas ang mga tindahan, at maghihintay ang mga guro sa pagdating ng kanilang mga mag-aaral.</p>
+        <p>Patuloy na iikot ang mundo na para bang walang nagbago. Ngunit may isang bagay na wala. Walang "Magandang umaga." Walang "Ingat ka." Walang "Kumain ka na ba?" Walang tawag mula sa kaibigang nangungulila. Walang mensaheng nagsasabing, "Nandito lang ako." Walang salitang maaaring magbigay ng pangalan sa isang damdaming kanina lamang ay nasa dibdib at ngayo'y walang paraan upang maipaliwanag. Sa isang iglap, magiging banyaga ang bawat isa sa kapwa. Hindi dahil nagbago ang kanilang mga mukha, kundi dahil nawala ang tulay na nagdurugtong sa isang isip patungo sa isa pa.</p>
+        <p>Isipin ang isang mundong hindi naman sinalanta ng digmaan, hindi nilamon ng baha, hindi niyanig ng lindol, at hindi nilamon ng apoy. Walang gusaling gumuho, walang kalsadang napunit, walang kuryenteng namatay. Nariyan pa rin ang mga telepono, computer, radyo, telebisyon at iba pang kagamitang matagal nang naging bahagi ng pang-araw-araw na pamumuhay.</p>
+        <p>Nariyan ang mga tao, ngunit tila may isang mahiwagang kamay na biglang nagbura sa kakayahan nilang magpabatid at umunawa. Gumagalaw ang mga labi ngunit walang kabuluhang pumapasok sa pandinig. Gumuguhit ang mga kamay ngunit walang kahulugang nabubuo sa isip. May mga matang nakatingin ngunit walang mensaheng nakararating. Sa mundong iyon, ang tao ay hindi lamang magiging tahimik. Siya ay magiging isang isla, napaliligiran ng napakaraming nilalang ngunit walang tulay patungo sa alinman sa mga ito.</p>
+        <p>Marahil, sa unang araw, iisipin nating isa lamang itong malaking kalituhan. Magtatanungan ang mga tao. Magkakatinginan. Magtatawanan sa pagtatangkang gawing biro ang hindi maipaliwanag na pangyayari. Ngunit habang lumilipas ang oras, mapapalitan ng pangamba ang pagtataka. Sapagkat paano mo sasabihin sa iyong ina na masakit ang iyong katawan kung hindi mo na maipaliwanag kung saan? Paano mo sasabihin sa isang doktor kung ano ang nararamdaman mo? Paano mo babalaan ang isang bata na huwag tumawid dahil paparating ang sasakyan? Paano mo sasabihin sa isang taong nawawala na nasa kabilang kalye lamang siya? Sa ganitong mundo, ang isang simpleng pagkakamali ay maaaring maging trahedya, at ang isang babalang hindi naiparating ay maaaring maging pagitan ng buhay at kamatayan.</p>
+        <p>Dito natin makikita na ang komunikasyon ay higit na malawak kaysa sa simpleng pagsasalita. Hindi lamang ito tunog na lumalabas sa bibig o mga titik na nakahanay sa isang pahina. Ito ay pagbibigay-kahulugan sa ating mga iniisip, nararamdaman at karanasan. Ito ang tahimik na sinulid na nagdurugtong sa ating pagkatao sa pagkatao ng iba. Sa pamamagitan nito, nalalaman nating hindi pala tayo nag-iisa. May ibang taong natatakot din. May ibang taong nasasaktan din. May ibang taong nangangarap din. May ibang taong naghihintay rin ng isang simpleng salita upang malaman na hindi siya nakalimutan.</p>
+        <p>Kung tutuusin, maging ang lipunan ay isang napakalaking kuwentong sabay-sabay nating isinusulat. Bago pa man maitayo ang mga paaralan, ospital, pamahalaan at iba pang institusyon, kinailangan munang mag-usap ang mga tao. May mga komunidad na nabuo dahil may mga suliraning nais nilang lutasin. May mga batas na isinulat dahil may mga taong nagkasundo kung ano ang makatarungan. May mga kasunduang nabuo dahil may mga taong nangakong tutuparin ang kanilang salita. May mga pagbabago sa kasaysayan na nagsimula lamang sa isang tinig na naglakas-loob magsabi ng, "Hindi ito tama." Ang isang kilusan ay maaaring magsimula sa isang panawagan. Ang isang rebolusyon ay maaaring magsimula sa isang ideya. Ang isang pagkakasundo ay maaaring magsimula sa isang pag-uusap. Kaya kung aalisin ang komunikasyon, hindi lamang tayo mawawalan ng paraan upang magpalitan ng mensahe. Mawawala ang isa sa mga pundasyong nagpapanatili sa lipunan.</p>
+        <p>At marahil, dito nagiging mas mapanganib ang katahimikan. Sapagkat hindi lahat ng digmaan ay nagsisimula sa putok ng baril. May mga digmaang nagsisimula sa hindi pagkakaunawaan. May mga alitang ipinanganak mula sa isang salitang mali ang pagkakarinig. May mga pagkakaibigang namamatay dahil sa mga bagay na hindi kailanman naipaliwanag. May mga pamilyang nagkakalayo dahil sa mga salitang matagal nang gustong sabihin ngunit palaging ipinagpapaliban. Kapag walang komunikasyon, ang mga puwang sa pagitan ng mga tao ay napupuno ng hinala. At kapag ang hinala ay pinakain ng katahimikan, madali itong maging galit.</p>
+        <p>Mas nakakatakot pa rito, maaaring maging tahanan ng kasinungalingan ang mundong walang komunikasyon. Kapag may maling impormasyon, paano ito itatama? Kapag may maling paratang, paano maririnig ang kabilang panig? Kapag may isang kuwentong hindi totoo, paano mapatutunayang kasinungalingan ito? Ang katotohanan ay nangangailangan ng pagtatanong, pagsagot, paglilinaw at pagwawasto. Hindi ito basta nakahiga sa gitna ng daan at naghihintay na mapulot. Hinahanap ito. Sinusuri. Pinagtitibay. Ipinagtatanggol. Kaya kapag pinatahimik ang komunikasyon, pati ang katotohanan ay maaaring mawalan ng tinig.</p></div>
+    </article>
+    <article class="sulatin" id="dalawang-daigdig" data-lantad="taas">
+      <header class="sulatin__ulo">
+        <span class="sulatin__uri">Lathalain</span>
+        <h3>Dalawang Daigdig sa Loob at Labas ng Sarili</h3>
+        <p class="sulatin__linya">
+          <span class="may-akda">ni <a href="tagalikha-nhanz.html">Nhanz Chloie Perez</a></span>
+        </p>
+      </header>
+      <div class="sulatin__katawan"><p>May mga salitang lumalabas sa bibig ngunit hindi umaabot sa puso, at may mga damdaming nananatiling nakakulong sapagkat walang lakas ng loob na bigkasin. Dito nagiging mahalaga ang interpersonal at intrapersonal na komunikasyon, dalawang ugnayang tila magkaiba, ngunit kapwa mahalaga sa paghubog ng isang taong marunong makitungo sa mundo at umunawa sa kaniyang sarili.</p>
+        <p>Ang interpersonal na komunikasyon ay ang tulay na nagdurugtong sa atin sa ibang tao. Sa simpleng pakikinig sa kaibigan, pakikipag-usap sa pamilya, pakikipagtulungan sa kaklase, o pag-unawa sa taong may ibang pananaw, natututuhan nating hindi umiikot ang mundo sa sarili lamang. Dito nabubuo ang tiwala, pagkakaibigan, pagkakaisa, at pagkalinga. Isang maayos na pag-uusap ang maaaring maghilom ng hindi pagkakaunawaan; isang simpleng "naiintindihan kita" ang maaaring maging sandalan ng isang pusong pagod na.</p>
+        <p>Ngunit bago natin matutuhang unawain ang iba, kailangan muna nating harapin ang tahimik na mundong nasa loob natin. Ito ang intrapersonal na komunikasyon, ang pakikipag-usap sa sariling isip, damdamin, pangarap, takot, at konsensiya. Sa mga sandaling tayo lamang ang kaharap ng salamin, doon natin tinatanong ang sarili kung tama ba ang ating pinili, kung saan tayo patungo, at kung ano ba talaga ang nais nating maging. Hindi ito simpleng pag-iisip; ito ay isang tahimik na paglalakbay patungo sa pagkilala sa sariling pagkatao.</p>
+        <p>Sapagkat paano natin mauunawaan ang ibang tao kung tayo mismo ay hindi natin kilala? Paano tayo magiging mabuting kaibigan kung hindi natin alam kung paano alagaan ang sariling damdamin? At paano tayo makabubuo ng matatag na ugnayan sa iba kung ang sarili nating mundo ay punô ng kaguluhang ayaw nating harapin?</p>
+        <p>Ang isa ay nagtuturo sa ating makinig sa iba; ang isa nama'y nagtuturo sa ating pakinggan ang sarili. Ang isa ay bumubuo ng tulay patungo sa kapwa; ang isa ay naglalatag ng daan patungo sa sariling pagkatao.</p>
+        <p>Dahil bago natin maabot ang ibang puso, kailangan muna nating magkaroon ng lakas na harapin ang sarili. At kapag natutuhan nating pakinggan ang dalawang mundong ito, ang mundong nasa ating paligid at ang mundong tahimik na naninirahan sa ating kalooban, mas nagiging makabuluhan ang bawat salitang binibigkas, bawat katahimikang pinipili, at bawat ugnayang ating binubuo.</p></div>
+    </article>
+    <article class="sulatin" id="balik-scientist" data-lantad="taas">
+      <header class="sulatin__ulo">
+        <span class="sulatin__uri">Lathalain</span>
+        <h3>Balik Scientist, Nagpapalakas sa Unibersidad sa Pananaliksik at Pagbuo ng Bioinspired Innovations</h3>
+        <p class="sulatin__linya">
+          <span class="may-akda">ni <a href="tagalikha-nhanz.html">Nhanz Chloie Perez</a></span>
+        </p>
+      </header>
+      <div class="sulatin__katawan"><p>Nagbibigay ng malaking ambag ang Balik Scientist Program sa pagpapalakas ng kakayahan ng mga unibersidad sa Pilipinas sa pananaliksik at development (R&D), partikular sa pagbuo ng mga makabagong teknolohiyang hango sa kalikasan o bioinspired innovations.</p>
+        <p>Sa pamamagitan ng programa, nabibigyan ng pagkakataon ang mga institusyong pang-akademiko na makipagtulungan sa mga Pilipinong siyentistang may karanasan sa ibang bansa. Layunin nitong maibahagi ng mga eksperto ang kanilang kaalaman, kasanayan, at karanasan upang mapaunlad ang mga lokal na proyekto sa agham at teknolohiya.</p>
+        <p>Ang mga bioinspired innovation ay tumutukoy sa mga teknolohiya o solusyong ginagaya o hinahango ang mga prinsipyo mula sa kalikasan. Sa halip na lumikha ng solusyon mula sa wala, pinag-aaralan ng mga mananaliksik kung paano gumagana ang mga organismo, materyales, at proseso sa kalikasan upang makagawa ng mga bagong teknolohiyang maaaring gamitin ng tao.</p>
+        <p>Mula sa mga katangian ng halaman at hayop hanggang sa paraan ng paggalaw at pakikibagay ng mga organismo sa kanilang kapaligiran, maaaring magsilbing inspirasyon ang kalikasan sa pagbuo ng mga makabagong produkto at proseso. Dahil dito, itinuturing na mahalagang larangan ang bioinspired research sa patuloy na pag-unlad ng agham at teknolohiya.</p>
+        <p>Sa tulong ng Balik Scientist Program, mas napapalawak ang kakayahan ng mga unibersidad na magsagawa ng mga pag-aaral na nangangailangan ng mataas na antas ng kaalaman at teknikal na kasanayan. Nagbibigay rin ito ng pagkakataon para sa mga lokal na mananaliksik at estudyante na matuto mula sa mga eksperto at magkaroon ng mas malawak na exposure sa mga makabagong pamamaraan ng pananaliksik.</p>
+        <p>Hindi lamang kaalaman ang naibabahagi sa pamamagitan ng programa. Maaari ring mapalakas ang mga laboratoryo, research facilities, at mga ugnayan ng mga institusyon sa iba pang research organizations. Sa ganitong paraan, mas nagiging handa ang mga unibersidad na magsagawa ng mga pag-aaral na maaaring magkaroon ng praktikal na aplikasyon sa lipunan.</p>
+        <p>Mahalaga rin ang ganitong uri ng pananaliksik sa larangan ng kalusugan. Ang pag-aaral sa mga natural na proseso at materyales ay maaaring magbukas ng posibilidad para sa pagbuo ng mga bagong materyales, teknolohiya, at pamamaraan na maaaring makatulong sa healthcare at iba pang larangan.</p>
+        <p>Bukod sa health applications, maaaring magkaroon ng gamit ang bioinspired innovations sa engineering, environmental science, materials science, agriculture, at iba pang larangan. Dahil nakaugat ang mga ito sa pag-aaral ng kalikasan, maaari rin itong magbigay ng mga ideya para sa mas episyente at mas sustainable na mga solusyon.</p>
+        <p>Para sa mga unibersidad, ang pagkakaroon ng mga eksperto at research collaborators ay mahalaga sa pagbuo ng mas matibay na research culture. Maaari nitong hikayatin ang mga estudyante at guro na mas aktibong makilahok sa scientific research at maghanap ng mga solusyong tumutugon sa mga tunay na pangangailangan ng bansa.</p>
+        <p>Sa pamamagitan ng pagpapalitan ng kaalaman, nabibigyan din ng pagkakataon ang mga lokal na siyentista na makipag-ugnayan sa pandaigdigang scientific community. Maaari itong makatulong sa pagbuo ng mga bagong research partnerships at pagpapalawak ng oportunidad para sa mga susunod na henerasyon ng Filipino researchers.</p>
+        <p>Patuloy na mahalaga ang papel ng mga programa tulad ng Balik Scientist sa pagpapaunlad ng research and development sa bansa. Sa halip na umasa lamang sa mga teknolohiyang nagmumula sa ibang bansa, binibigyan nito ng pagkakataon ang mga Pilipinong institusyon na bumuo ng sariling kaalaman at mga makabagong solusyon.</p>
+        <p>Sa huli, ipinapakita ng bioinspired research kung paano maaaring maging inspirasyon ang kalikasan sa paglutas ng mga makabagong suliranin. Sa suporta ng Balik Scientist Program at pakikipagtulungan ng mga unibersidad at eksperto, mas napapalakas ang kakayahan ng bansa na lumikha ng mga teknolohiyang maaaring makatulong sa kalusugan, kapaligiran, industriya, at iba pang sektor ng lipunan.</p></div>
+    </article>
+    <article class="sulatin" id="sa-bawat-salita" data-lantad="taas">
+      <header class="sulatin__ulo">
+        <span class="sulatin__uri">Lathalain</span>
+        <h3>Sa Bawat Salita, May Kulturang Buhay</h3>
+        <p class="sulatin__linya">
+          <span class="may-akda">ni <a href="tagalikha-nhanz.html">Nhanz Chloie Perez</a></span>
+        </p>
+      </header>
+      <div class="sulatin__katawan"><p>Tuwing Agosto, tila mas nagiging makulay ang mga paaralan sa buong bansa. Makikita ang mga kasuotang hango sa iba't ibang pangkat etniko, maririnig ang mga tulang binibigkas sa harap ng entablado, at mapapansin ang mga plakard na nagtatampok sa kagandahan ng wikang Filipino. Ngunit sa likod ng mga paligsahan, kasuotan, at pagdiriwang ay isang mas malalim na tanong: Bakit nga ba mahalaga ang Buwan ng Wika?</p>
+        <p>Higit pa sa isang taunang selebrasyon ang Buwan ng Wika. Isa itong pagkakataon upang balikan at pahalagahan ang wikang nagsisilbing tulay sa pagitan ng mga Pilipino. Sa kabila ng pagkakaiba-iba ng mga rehiyon, kultura, at katutubong wika sa bansa, nagkakaroon tayo ng paraan upang magkaunawaan at magbahagi ng mga karanasan. Sa bawat salitang binibigkas natin, may kuwentong nagmumula sa ating pagkatao bilang Pilipino.</p>
+        <p>Ang wika ay hindi lamang ginagamit upang makapagsalita o makapagsulat. Ito ang paraan kung paano natin ipinapahayag ang ating damdamin, paniniwala, pangarap, at pananaw sa mundo. Sa simpleng salitang "salamat," naipapakita ang pagpapahalaga. Sa "mahal kita," naipapahayag ang pagmamahal. Sa "kaya natin," naibabahagi ang pag-asa. Minsan, ilang salita lamang ang kailangan upang maipakita ang isang buong bahagi ng ating pagkatao.</p>
+        <p>Ngunit ang wika ay higit pa sa mga salitang ginagamit natin araw-araw. Nakaukit din dito ang kasaysayan ng isang bayan. Sa mga salawikain, bugtong, awit, epiko, kuwento, at tula, naipapasa mula sa isang henerasyon patungo sa susunod ang mga aral at karanasan ng ating mga ninuno. Kapag pinahahalagahan natin ang wika, pinahahalagahan din natin ang mga kuwentong bumuo sa ating pagkakakilanlan.</p>
+        <p>Mahalaga rin ang Buwan ng Wika dahil ipinapaalala nito sa kabataan na hindi dapat ikahiya ang sariling wika. Sa panahong laganap ang paggamit ng Ingles at iba pang banyagang wika, madaling isipin na mas moderno o mas prestihiyoso ang paggamit ng mga ito. Ngunit hindi dapat maging sukatan ng talino o katayuan ng isang tao ang wikang kaniyang ginagamit. Ang tunay na mahalaga ay ang kakayahang makipagkomunikasyon nang malinaw habang ipinagmamalaki ang sariling pinagmulan.</p>
+        <p>Sa mga paaralan, nagiging pagkakataon ang Buwan ng Wika upang mas makilala ng mga mag-aaral ang iba't ibang anyo ng kulturang Pilipino. Sa pamamagitan ng pagsulat, pagbigkas ng tula, pagsasadula, pagkukuwento, at iba pang gawain, hindi lamang salita ang kanilang natututuhan. Nakikilala rin nila ang iba't ibang tradisyon at pananaw na bumubuo sa malawak at makulay na kultura ng bansa.</p>
+        <p>Gayunpaman, hindi dapat natatapos ang pagpapahalaga sa wika kapag natapos na ang Agosto. Walang saysay ang pagdiriwang kung isang buwan lamang natin ipinagmamalaki ang sariling wika ngunit nakakalimutan natin itong gamitin at pahalagahan sa pang-araw-araw na buhay. Ang tunay na diwa ng Buwan ng Wika ay makikita sa paraan kung paano natin ginagamit ang wika upang makipagkapwa, magbahagi ng kaalaman, at panatilihing buhay ang ating kultura.</p>
+        <p>Mahalaga ring kilalanin na ang Pilipinas ay tahanan ng napakaraming wika. Ang Filipino ay nagsisilbing pambansang wika, ngunit hindi nangangahulugang dapat mawala o maisantabi ang mga katutubong wika. Ang bawat wika ay may sariling kuwento, bokabularyo, kasaysayan, at pananaw sa mundo. Kapag may wikang nawawala, may bahagi rin ng kulturang maaaring mawala kasama nito.</p>
+        <p>Kaya naman ang Buwan ng Wika ay hindi lamang pagdiriwang ng isang wika. Ito ay pagdiriwang ng pagkakaiba-iba ng mga tinig na bumubuo sa Pilipinas. Mula Luzon hanggang Mindanao, bawat salita at bawat wika ay may ambag sa pagkakakilanlan ng bansa.</p>
+        <p>Sa huli, maaaring magbago ang teknolohiya, uso, at paraan ng pamumuhay, ngunit hindi dapat mawala ang pagpapahalaga sa sariling wika. Dahil sa bawat salitang ating ginagamit ay may kulturang ipinapasa, kasaysayang inaalala, at pagkakakilanlang pinangangalagaan.</p>
+        <p>Ang Buwan ng Wika ay hindi lamang tungkol sa pagdiriwang ng mga salita. Ito ay tungkol sa pag-alala kung sino tayo, saan tayo nagmula, at kung ano ang nais nating ipamana sa susunod na henerasyon. Sapagkat habang buhay ang ating wika, buhay rin ang kuwentong Pilipino.</p></div>
+    </article>
+        </div>
+      </div>
+
+      <a class="bumalik" href="IDKYOUTUBETUTURIALINDEX.html#mga-bahagi"><svg aria-hidden="true"><use href="#i-balik"/></svg>Bumalik sa mga bahagi</a>
+    </section>
+
+  </div>
+</main>
+
+<div class="kontrol-basa" aria-label="Mga kontrol sa pagbasa">
+  <button type="button" class="sa-taas" aria-label="Bumalik sa itaas">
+    <svg aria-hidden="true"><use href="#i-taas"/></svg>
+  </button>
+</div>
+
+<footer class="talababa">
+  <nav class="talababa__hanay" aria-label="Talaan sa paanan">
+    <a href="IDKYOUTUBETUTURIALINDEX.html">Unang Pahina</a>
+    <a href="panimula.html">Panimula</a>
+    <a href="talaan.html">Mga Sulatin</a>
+    <a href="IDKYOUTUBETUTURIALINDEX.html#makata">Mga Makata</a>
+  </nav>
+</footer>
+
+<script src="assets/akda.js"></script>
+<script src="assets/gunitala.js"></script>
+</body>
+</html>

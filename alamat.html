@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alamat · GuniTala</title>
+<meta name="description" content="Alamat sa GuniTala. Kwentong bayan na nagpapaliwanag sa pinagmulan ng isang lugar, bagay, o kaugalian.">
+<meta name="author" content="Pangkat 2 — Mabisang Komunikasyon">
+<meta name="theme-color" content="#1b1006">
+<meta property="og:title" content="Alamat · GuniTala">
+<meta property="og:description" content="Alamat sa GuniTala. Kwentong bayan na nagpapaliwanag sa pinagmulan ng isang lugar, bagay, o kaugalian.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="gunitala-logo.png">
+<link rel="icon" href="gunitala-logo.png">
+<link rel="stylesheet" href="assets/tipo.css">
+<link rel="stylesheet" href="assets/gunitala.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <filter id="gilid-punit" x="-4%" y="-2%" width="108%" height="104%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.055" numOctaves="3" seed="9" result="ingay"/>
+    <feDisplacementMap in="SourceGraphic" in2="ingay" scale="7"
+                       xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <linearGradient id="g-balahibo" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#e8c98a"/><stop offset="55%" stop-color="#b1873f"/>
+    <stop offset="100%" stop-color="#6d451b"/>
+  </linearGradient>
+  <radialGradient id="g-tinta" cx="42%" cy="36%" r="66%">
+    <stop offset="0%" stop-color="#2a1a0c"/><stop offset="100%" stop-color="#0a0501"/>
+  </radialGradient>
+  <linearGradient id="g-tanso" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#a9743a"/><stop offset="100%" stop-color="#4d3018"/>
+  </linearGradient>
+</defs>
+
+<symbol id="i-hanap" viewBox="0 0 22 22" fill="none" stroke="currentColor"
+        stroke-width="1.7" stroke-linecap="round">
+  <circle cx="9.2" cy="9.2" r="6.3"/><path d="M13.8 13.8 L19 19"/>
+</symbol>
+<symbol id="i-palaso" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M2 8h11.5M9.5 4 13.8 8l-4.3 4"/>
+</symbol>
+<symbol id="i-balik" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M14 8H2.5M6.5 4 2.2 8l4.3 4"/>
+</symbol>
+<symbol id="i-taas" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 13.5V3M3.8 7.2 8 3l4.2 4.2"/>
+</symbol>
+<symbol id="i-hamon" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+        stroke-width="1.6" stroke-linecap="round">
+  <path d="M2.5 5.5h15M2.5 10h15M2.5 14.5h15"/>
+</symbol>
+<symbol id="i-ekis" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+        stroke-width="1.6" stroke-linecap="round">
+  <path d="M4.8 4.8 15.2 15.2M15.2 4.8 4.8 15.2"/>
+</symbol>
+<symbol id="i-selyo" viewBox="0 0 64 64">
+  <path fill="currentColor" d="M60.27 32.00 C60.23 34.98 59.97 37.90 59.38 40.90 C58.78 43.89 58.49 47.61 56.70 49.95 C54.92 52.29 51.30 53.39 48.65 54.92 C46.01 56.46 43.59 58.14 40.82 59.14 C38.04 60.14 34.86 61.17 32.00 60.92 C29.14 60.67 26.46 58.63 23.66 57.67 C20.86 56.70 17.75 56.53 15.21 55.10 C12.68 53.68 10.38 51.43 8.44 49.12 C6.50 46.81 4.06 44.09 3.56 41.24 C3.06 38.39 5.08 34.96 5.45 32.00 C5.82 29.04 4.94 26.08 5.79 23.48 C6.64 20.89 9.10 19.03 10.53 16.40 C11.96 13.78 12.31 9.81 14.37 7.74 C16.44 5.68 19.97 4.35 22.91 4.01 C25.84 3.67 28.90 5.92 32.00 5.70 C35.10 5.48 38.51 2.45 41.52 2.69 C44.53 2.93 47.71 5.12 50.06 7.14 C52.42 9.16 54.06 12.17 55.65 14.81 C57.25 17.46 58.86 20.16 59.63 23.02 C60.40 25.89 60.31 29.02 60.27 32.00 Z"/>
+  <path fill="none" stroke="#ece0be" stroke-width="1.5" opacity=".5" d="M52.61 32.00 C52.57 34.31 51.67 36.62 50.94 38.90 C50.22 41.17 49.77 43.92 48.29 45.66 C46.80 47.41 44.14 48.26 42.02 49.35 C39.90 50.44 37.82 51.79 35.56 52.21 C33.31 52.63 30.79 52.29 28.50 51.85 C26.21 51.41 24.01 50.59 21.84 49.59 C19.68 48.59 16.88 47.66 15.50 45.85 C14.12 44.03 14.20 41.02 13.56 38.71 C12.91 36.41 11.66 34.25 11.62 32.00 C11.58 29.75 12.48 27.36 13.31 25.20 C14.13 23.03 15.23 21.02 16.55 19.04 C17.87 17.05 19.21 14.44 21.20 13.30 C23.19 12.15 26.11 12.47 28.51 12.18 C30.91 11.89 33.32 11.21 35.60 11.58 C37.88 11.95 40.08 13.25 42.16 14.40 C44.24 15.55 46.59 16.73 48.09 18.50 C49.59 20.27 50.40 22.78 51.15 25.03 C51.91 27.28 52.64 29.69 52.61 32.00 Z"/>
+  <path fill="#ece0be" opacity=".45"
+        d="M32 20 34.4 28.6 43 26.2 37.4 33 43 39.8 34.4 37.4 32 46 29.6 37.4 21 39.8 26.6 33 21 26.2 29.6 28.6Z"/>
+</symbol>
+<symbol id="o-fleuron" viewBox="0 0 60 20">
+  <path fill="currentColor" d="M30 3 L35.5 10 L30 17 L24.5 10 Z M22.5 10 C15 3.5, 8.5 5.5, 1.5 10 C8.5 14.5, 15 16.5, 22.5 10 Z M37.5 10 C45 3.5, 51.5 5.5, 58.5 10 C51.5 14.5, 45 16.5, 37.5 10 Z"/>
+</symbol>
+<symbol id="o-sulok" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+  <path d="M1.5 38.5V9C1.5 4.9 4.9 1.5 9 1.5h29.5"/>
+  <path d="M1.5 20C11 20 20 11 20 1.5" opacity=".6"/>
+  <circle cx="7" cy="7" r="1.6" fill="currentColor" stroke="none"/>
+</symbol>
+<symbol id="o-marka" viewBox="0 0 64 64">
+  <g fill="none" stroke="currentColor" stroke-width="1.8">
+    <circle cx="32" cy="40" r="17.5"/>
+    <path d="M32 22.5V4M24.5 11H39.5M14.6 40h34.8M32 22.5v35"/>
+  </g>
+  <text x="23" y="52" text-anchor="middle" fill="currentColor"
+        font-family="Bodoni Moda, Georgia, serif" font-size="12" font-weight="700">G</text>
+  <text x="41" y="52" text-anchor="middle" fill="currentColor"
+        font-family="Bodoni Moda, Georgia, serif" font-size="12" font-weight="700">T</text>
+</symbol>
+<symbol id="i-aklat" viewBox="0 0 64 64" fill="none" stroke="currentColor"
+        stroke-width="1.9" stroke-linejoin="round">
+  <path d="M32 18c-6-5-16-7-24-6v34c8-1 18 1 24 6 6-5 16-7 24-6V12c-8-1-18 1-24 6Z"/>
+  <path d="M32 18v40"/>
+  <g stroke-width="1.3" opacity=".55">
+    <path d="M14 24h11M14 30h11M14 36h9M39 24h11M39 30h11M39 36h9"/>
+  </g>
+</symbol>
+
+<symbol id="p-panulat" viewBox="0 0 70 260">
+  <path fill="url(#g-balahibo)" stroke="#40290f" stroke-width="1.5"
+        d="M35 8C15 30 6 70 10 120c3 35 10 65 20 95l4 30c0 0-4 5-7 13l6-8 3 8 4-12-4-30c12-30 21-62 22-98C60 68 53 30 35 8Z"/>
+  <path fill="none" stroke="#40290f" stroke-width="1.2" opacity=".7"
+        d="M35 12c-5 48-5 138-2 232"/>
+  <g stroke="#40290f" stroke-width=".8" opacity=".5">
+    <path d="M35 30 16 40M35 30l19 10M34 55 14 68M34 55l21 12M33 82 13 96M33 82l22 13M32 110l-18 14M32 110l22 13M31 138l-15 12M31 138l19 12M31 165l-13 11M31 165l15 11"/>
+  </g>
+</symbol>
+<symbol id="p-tintahan" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="47" fill="url(#g-tanso)" stroke="#241408" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="36" fill="#40290f" stroke="#241408" stroke-width="1.5"/>
+  <circle cx="60" cy="60" r="28" fill="url(#g-tinta)"/>
+  <path d="M42 46a24 24 0 0 1 26-8" fill="none" stroke="#c9a468"
+        stroke-width="3" stroke-linecap="round" opacity=".45"/>
+  <circle cx="104" cy="98" r="4.5" fill="#120802" opacity=".8"/>
+  <circle cx="112" cy="106" r="2.4" fill="#120802" opacity=".65"/>
+</symbol>
+<symbol id="p-sobre" viewBox="0 0 180 118">
+  <rect x="3" y="3" width="174" height="112" fill="#e2d0a4" stroke="#6f5028" stroke-width="2.5"/>
+  <path d="M3 6 90 62 177 6" fill="none" stroke="#6f5028" stroke-width="2.5"/>
+  <path d="M3 112 64 62M177 112 116 62" fill="none" stroke="#6f5028" stroke-width="2" opacity=".6"/>
+  <path fill="#9e2b1e" transform="translate(74 46) scale(.5)" d="M60.27 32.00 C60.23 34.98 59.97 37.90 59.38 40.90 C58.78 43.89 58.49 47.61 56.70 49.95 C54.92 52.29 51.30 53.39 48.65 54.92 C46.01 56.46 43.59 58.14 40.82 59.14 C38.04 60.14 34.86 61.17 32.00 60.92 C29.14 60.67 26.46 58.63 23.66 57.67 C20.86 56.70 17.75 56.53 15.21 55.10 C12.68 53.68 10.38 51.43 8.44 49.12 C6.50 46.81 4.06 44.09 3.56 41.24 C3.06 38.39 5.08 34.96 5.45 32.00 C5.82 29.04 4.94 26.08 5.79 23.48 C6.64 20.89 9.10 19.03 10.53 16.40 C11.96 13.78 12.31 9.81 14.37 7.74 C16.44 5.68 19.97 4.35 22.91 4.01 C25.84 3.67 28.90 5.92 32.00 5.70 C35.10 5.48 38.51 2.45 41.52 2.69 C44.53 2.93 47.71 5.12 50.06 7.14 C52.42 9.16 54.06 12.17 55.65 14.81 C57.25 17.46 58.86 20.16 59.63 23.02 C60.40 25.89 60.31 29.02 60.27 32.00 Z"/>
+</symbol>
+</svg>
+
+<a class="laktawan" href="#nilalaman">Laktawan, dumiretso sa nilalaman</a>
+
+<div id="pasimula" role="status" aria-label="Naglilimbag">
+  <div class="plato plato--taas"></div>
+  <div class="plato plato--baba"></div>
+  <div class="nilalaman">
+    <img src="gunitala-logo.png" alt="" width="220" height="173">
+    <div class="sukat-guhit"><i></i></div>
+    <p class="titik">Inililimbag</p>
+  </div>
+</div>
+<div id="tabing" aria-hidden="true"></div>
+<div class="mesa" aria-hidden="true"></div>
+<canvas id="alikabok" aria-hidden="true"></canvas>
+
+<div class="balumbon" aria-hidden="true"></div>
+
+<header class="ulohan">
+  <div class="ulohan__loob">
+    <a class="tatak" href="IDKYOUTUBETUTURIALINDEX.html" aria-label="GuniTala, unang pahina">
+      <img src="gunitala-logo.png" alt="" width="40" height="40">
+      <span>
+        <span class="tatak__pangalan">GuniTala</span>
+        <span class="tatak__lagay">Pangkat II</span>
+      </span>
+    </a>
+
+    <nav class="tala" aria-label="Pangunahing talaan">
+      <a href="panimula.html">Panimula</a>
+      <a href="IDKYOUTUBETUTURIALINDEX.html#mga-bahagi">Lahat</a>
+      <a href="talaan.html">Mga Sulatin</a>
+      <a href="IDKYOUTUBETUTURIALINDEX.html#makata">Mga Makata</a>
+    </nav>
+
+    <button class="pindutan-ulo hanapin-pindutan" type="button" data-hanap-pindutan
+            aria-label="Hanapin ang akda">
+      <svg aria-hidden="true"><use href="#i-hanap"/></svg>
+      <kbd>/</kbd>
+    </button>
+    <button class="pindutan-ulo hamon" type="button"
+            aria-expanded="false" aria-label="Buksan ang talaan ng mga pahina">
+      <svg aria-hidden="true"><use href="#i-hamon"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="tala-lagusan" role="dialog" aria-modal="true" aria-label="Talaan">
+  <nav>
+    <ol>
+        <li style="--i:0"><a href="panimula.html"><span class="bilang">1</span>Panimula</a></li>
+        <li style="--i:1"><a href="IDKYOUTUBETUTURIALINDEX.html#mga-bahagi"><span class="bilang">2</span>Lahat</a></li>
+        <li style="--i:2"><a href="talaan.html"><span class="bilang">3</span>Mga Sulatin</a></li>
+        <li style="--i:3"><a href="IDKYOUTUBETUTURIALINDEX.html#makata"><span class="bilang">4</span>Mga Makata</a></li>
+    </ol>
+  </nav>
+</div>
+
+<div id="kahon-talaan" role="dialog" aria-modal="true" aria-hidden="true"
+     aria-label="Hanapin sa talaan ng akda">
+  <div class="kahon">
+    <div class="kahon__ulo">
+      <svg aria-hidden="true"><use href="#i-hanap"/></svg>
+      <label class="sr-lamang" for="hanap-titik">Hanapin ang pamagat o manunulat</label>
+      <input id="hanap-titik" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Hanapin ang pamagat, manunulat, o uri…">
+    </div>
+    <div class="kahon__salain">
+        <button class="tsip" type="button" data-uri="lahat" aria-pressed="true">Lahat</button>
+        <button class="tsip" type="button" data-uri="sanaysay" aria-pressed="false">Sanaysay</button>
+        <button class="tsip" type="button" data-uri="maiksingkwento" aria-pressed="false">Maikling Kwento</button>
+        <button class="tsip" type="button" data-uri="balita" aria-pressed="false">Balita</button>
+        <button class="tsip" type="button" data-uri="tula" aria-pressed="false">Tula</button>
+        <button class="tsip" type="button" data-uri="alamat" aria-pressed="false">Alamat</button>
+        <button class="tsip" type="button" data-uri="kwentongbayan" aria-pressed="false">Kwentong Bayan</button>
+        <button class="tsip" type="button" data-uri="lathalain" aria-pressed="false">Lathalain</button>
+        <button class="tsip" type="button" data-uri="editoryal" aria-pressed="false">Editoryal</button>
+        <button class="tsip" type="button" data-uri="parabula" aria-pressed="false">Parabula</button>
+        <button class="tsip" type="button" data-uri="pabula" aria-pressed="false">Pabula</button>
+    </div>
+    <div class="kahon__bunga">
+      <ul id="hanap-bunga"></ul>
+      <p class="kahon__wala" id="hanap-wala" hidden>Hi Si Adam ito Idk ano yan sinesearch mo</p>
+    </div>
+    <div class="kahon__paa">
+      <span>↑ ↓ pumili · ↵ buksan · esc isara</span>
+      <span id="hanap-bilang"></span>
+    </div>
+  </div>
+</div>
+
+
+<main id="nilalaman">
+  <div class="pahina pahina--luwang">
+
+    <section class="bahagi">
+      <nav class="landas" aria-label="Kinaroroonan"><a href="IDKYOUTUBETUTURIALINDEX.html">Unang Pahina</a><span class="hiwalay" aria-hidden="true">/</span><a href="IDKYOUTUBETUTURIALINDEX.html#mga-bahagi">Mga Bahagi</a><span class="hiwalay" aria-hidden="true">/</span><span>Alamat</span></nav>
+      <div class="ulo-plato ulo-plato--kaliwa">
+        <h1 class="ulo-pamagat" data-titik>Alamat</h1>
+        <p class="ulo-tagline">Kwentong bayan na nagpapaliwanag sa pinagmulan ng isang lugar, bagay, o kaugalian.</p>
+        <span class="hanay ulo-meta">Bea Janine Nacario &middot; Micah Alexa Lopez</span>
+      </div>
+    </section>
+
+    <section class="bahagi">
+      <div class="basa-balangkas">
+        <aside class="gilid-talaan" aria-label="Nilalaman ng pahinang ito">
+          <h2>Nilalaman</h2>
+          <ol></ol>
+        </aside>
+        <div>
+    <article class="sulatin" id="ang-alamat-ng-huling-kampana" data-lantad="taas">
+      <header class="sulatin__ulo">
+        <span class="sulatin__uri">Alamat</span>
+        <h3>Ang Alamat ng Huling Kampana</h3>
+        <p class="sulatin__linya">
+          <span class="may-akda">ni <a href="tagalikha-micah.html">Micah Alexa Lopez</a></span>
+        </p>
+      </header>
+      <div class="sulatin__katawan"><p>Noong unang panahon, sa isang tahimik na baryo sa tabi ng bundok, may isang binatang nagngangalang <em>Amihan</em>. Siya ay kilala hindi dahil sa kanyang lakas, kundi dahil hindi niya kayang tiisin na may taong nangangailangan ng tulong.</p>
+        <p>Isang gabi, gumuho ang bahagi ng bundok matapos ang malakas na ulan. Naharangan ang daan palabas ng baryo, at maraming pamilya ang naiwan sa kabilang bahagi.</p>
+        <p>Sa gitna ng takot, narinig ni Amihan ang kampana ng baryo. Alam niyang senyales iyon na may mga taong nangangailangan ng tulong. Sa kabila ng panganib, tumawid siya sa rumaragasang tubig upang hanapin ang mga naiwan.</p>
+        <p>Isa-isa niyang ginabayan ang mga tao patungo sa ligtas na lugar. Nang makabalik ang huling pamilya, isang malakas na dagundong ang narinig mula sa bundok.</p>
+        <p>Hindi na nakita si Amihan.</p>
+        <p>Kinabukasan, natagpuan ng mga taga-baryo ang kampanang dala niya sa tabi ng isang malaking puno. Mula noon, tuwing may panganib, kusang tumutunog ang kampana kahit walang humahawak dito.</p></div>
+      <aside class="aral">
+        <span class="aral__label">Aral ng Alamat</span>
+        <svg class="aral__selyo" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-selyo"/></svg>
+        <p class="aral__talata">"Hangga't may taong handang tumulong, hindi kailanman mawawala ang pag-asa." Simula noon, tinawag nila itong Huling Kampana, bilang alaala sa isang ordinaryong binatang naging bayani ng kanilang baryo.</p>
+        
+      </aside>
+    </article>
+    <article class="sulatin" id="alamat-ng-salitang-nag-uugnay" data-lantad="taas">
+      <header class="sulatin__ulo">
+        <span class="sulatin__uri">Alamat</span>
+        <h3>Alamat ng Salitang Nag-uugnay</h3>
+        <p class="sulatin__linya">
+          <span class="may-akda">ni <a href="tagalikha-bea.html">Bea Janine Nacario</a></span>
+        </p>
+      </header>
+      <div class="sulatin__katawan"><p>Noong unang panahon, bago pa magkaroon ng mga paaralan, telepono, radyo, at social media, may isang maliit na baryo na tinatawag na Baryo Malinaw. Napapaligiran ito ng matatataas na bundok at luntiang kagubatan. Sa gitna ng baryo ay may isang malaking punong tinatawag nilang Punong Buhay, na sinasabing mas matanda pa kaysa sa kanilang mga ninuno.</p>
+        <p>Ang mga tao sa Baryo Malinaw ay payapa at masisipag. May mga magsasaka, mangingisda, manghahabi, at mangangalakal. Ngunit mayroon silang isang malaking problema: wala silang wikang ginagamit upang maipahayag nang malinaw ang kanilang mga iniisip at nararamdaman. Kapag may gustong sabihin ang isang tao, gumagamit lamang siya ng kilos, tingin, o tunog, at dahil magkakaiba ang paraan ng pag-unawa ng bawat isa, madalas silang nagkakamali ng interpretasyon.</p>
+        <p>Isang araw, may isang magsasakang nagngangalang Amaro na nakakita ng makapal na usok sa kabilang bundok. Alam niyang maaaring may sunog sa kagubatan at maaari itong kumalat sa kanilang baryo. Agad siyang tumakbo pabalik upang bigyan ng babala ang mga tao, ngunit sa kanyang pagtuturo at kilos ay hindi siya naintindihan. Ang iba ay nag-akalang may nakita siyang magandang tanawin; ang iba naman ay isang mabangis na hayop. Walang naniwala sa babala ni Amaro.</p>
+        <p>Maya-maya, lumakas ang hangin, kumapal ang usok, at unti-unting lumapit ang apoy sa kanilang lugar. Sa gitna ng kaguluhan, tumakbo ang isang batang babaeng nagngangalang Lira patungo sa Punong Buhay at taimtim na nanalangin: "Kung kaya lamang naming sabihin ang aming mga iniisip, baka mas madali naming matulungan ang isa't isa."</p>
+        <p>Biglang umihip ang malakas na hangin, at sa harap ni Lira ay lumitaw ang isang magandang diwata na may hawak na kumikinang na bulaklak. "Lira," sabi ng diwata, "matagal nang may kakayahan ang mga tao na makaramdam at mag-isip. Ngunit ang isip at damdamin ay kailangang maipahayag upang tunay na maunawaan ng iba." Iniabot niya ang bulaklak: "Kunin mo ito. Bibigyan ka nito ng tinig. Ngunit tandaan mo: ang tinig ay hindi lamang para sa pagsasalita. Ito ay para sa pagbabahagi, pakikinig, at pag-unawa."</p>
+        <p>Pagkahawak ni Lira sa bulaklak, sa unang pagkakataon ay nakapagsalita siya: "Sunog! Paparating ang apoy! Kailangan nating magtulungan!" Nagulat ang buong baryo sa malinaw na mga salitang narinig. Agad na sinabi ni Lira kung saan nanggagaling ang apoy at kung ano ang kailangang gawin, kumuha ng tubig ang mga magsasaka, tumulong magdala ng lalagyan ang mga mangingisda, at inilikas ng iba ang mga bata at matatanda. Sa unang pagkakataon, nagkaisa ang buong baryo dahil sa malinaw na pagpapahayag at pakikinig sa isa't isa, at napigilan nila ang paglapit ng apoy.</p>
+        <p>Mula noon, tinuruan ni Lira ang mga tao kung paano gamitin ang kanilang tinig: magsalita nang malinaw, makinig nang mabuti, magtanong kapag hindi naiintindihan, at igalang ang sinasabi ng iba. Tinawag nila ang bagong kakayahang ito na "komunikasyon," mula sa paniniwalang ang salita ay nagsisilbing tulay upang pagdugtungin ang puso at isipan ng bawat tao.</p></div>
+      <aside class="aral">
+        <span class="aral__label">Aral ng Alamat</span>
+        <svg class="aral__selyo" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-selyo"/></svg>
+        <p class="aral__talata">Ang komunikasyon ay mahalaga dahil ito ang nag-uugnay sa mga tao. Hindi sapat na marunong lamang tayong magsalita; kailangan din nating matutong makinig, umunawa, at gumalang sa sinasabi ng iba. Sa pamamagitan ng mabuting komunikasyon, nababawasan ang hindi pagkakaintindihan at mas nagiging madali ang pagtutulungan at pagkakaisa.</p>
+        
+      </aside>
+    </article>
+        </div>
+      </div>
+
+      <a class="bumalik" href="IDKYOUTUBETUTURIALINDEX.html#mga-bahagi"><svg aria-hidden="true"><use href="#i-balik"/></svg>Bumalik sa mga bahagi</a>
+    </section>
+
+  </div>
+</main>
+
+<div class="kontrol-basa" aria-label="Mga kontrol sa pagbasa">
+  <button type="button" class="sa-taas" aria-label="Bumalik sa itaas">
+    <svg aria-hidden="true"><use href="#i-taas"/></svg>
+  </button>
+</div>
+
+<footer class="talababa">
+  <nav class="talababa__hanay" aria-label="Talaan sa paanan">
+    <a href="IDKYOUTUBETUTURIALINDEX.html">Unang Pahina</a>
+    <a href="panimula.html">Panimula</a>
+    <a href="talaan.html">Mga Sulatin</a>
+    <a href="IDKYOUTUBETUTURIALINDEX.html#makata">Mga Makata</a>
+  </nav>
+</footer>
+
+<script src="assets/akda.js"></script>
+<script src="assets/gunitala.js"></script>
+</body>
+</html>
